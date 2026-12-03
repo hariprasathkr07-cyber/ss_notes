@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SS Seminar Document — Grade 9 NCERT Part 2 (Pages 50–53): Resistance and Resilience</title>
+<style>
+  @page {
+    size: A4;
+    margin: 16mm 16mm 18mm 16mm;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Georgia", "Times New Roman", serif;
+    color: #1f2421;
+    background: #f5f1e8;
+    margin: 0;
+    padding: 0;
+    line-height: 1.58;
+    font-size: 10.8pt;
+  }
+
+  .page-container {
+    max-width: 900px;
+    margin: 24px auto;
+    background: #ffffff;
+    padding: 36px 44px;
+    box-shadow: 0 8px 30px rgba(45, 32, 18, 0.12);
+    border-top: 8px solid #8c2d19;
+  }
+
+  @media print {
+    body {
+      background: #ffffff;
+    }
+    .page-container {
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+      box-shadow: none;
+      border-top: none;
+    }
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+    .no-break {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+  }
+
+  /* Header / Title Banner */
+  .seminar-header {
+    border-bottom: 3px double #8c2d19;
+    padding-bottom: 16px;
+    margin-bottom: 22px;
+  }
+
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 8.5pt;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .badge {
+    background: #8c2d19;
+    color: #fff8ee;
+    padding: 4px 10px;
+    border-radius: 3px;
+  }
+
+  .badge.secondary {
+    background: #d9822b;
+    color: #1f170d;
+  }
+
+  .badge.outline {
+    background: #fdf6ec;
+    color: #6b2414;
+    border: 1px solid #c99e6b;
+  }
+
+  h1 {
+    font-size: 21pt;
+    color: #5e190b;
+    margin: 6px 0 6px 0;
+    line-height: 1.22;
+  }
+
+  .subtitle {
+    font-size: 11.5pt;
+    color: #4f463d;
+    font-style: italic;
+    margin: 0 0 12px 0;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    background: #fbf7ef;
+    border: 1px solid #e2d4bd;
+    padding: 10px 14px;
+    border-radius: 5px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 9pt;
+  }
+
+  .meta-item strong {
+    display: block;
+    color: #7c2816;
+    font-size: 7.8pt;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  /* Headings */
+  h2 {
+    font-size: 14.5pt;
+    color: #6b1d0e;
+    border-left: 5px solid #c96a1b;
+    background: linear-gradient(to right, #fdf5e9, #ffffff);
+    padding: 6px 12px;
+    margin: 24px 0 12px 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+
+  h3 {
+    font-size: 11.8pt;
+    color: #2f3e46;
+    margin: 16px 0 6px 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    border-bottom: 1px solid #e6dfd3;
+    padding-bottom: 3px;
+  }
+
+  h4 {
+    font-size: 10.5pt;
+    color: #8c2d19;
+    margin: 10px 0 4px 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+
+  p {
+    margin: 6px 0 10px 0;
+    text-align: justify;
+  }
+
+  ul, ol {
+    margin: 6px 0 12px 0;
+    padding-left: 22px;
+  }
+
+  li {
+    margin-bottom: 5px;
+  }
+
+  .page-tag {
+    display: inline-block;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 8pt;
+    font-weight: 700;
+    color: #ffffff;
+    background: #355070;
+    padding: 2px 7px;
+    border-radius: 3px;
+    vertical-align: middle;
+    margin-left: 6px;
+  }
+
+  /* Key Notes Box */
+  .key-notes-box {
+    background: #f4f8fb;
+    border: 1px solid #bfd4e6;
+    border-left: 5px solid #2b5b84;
+    border-radius: 5px;
+    padding: 12px 16px;
+    margin: 14px 0;
+  }
+
+  .key-notes-box .box-title {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 700;
+    color: #1d4263;
+    text-transform: uppercase;
+    font-size: 9.2pt;
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+  }
+
+  /* NCERT Special Boxes */
+  .ncert-box {
+    border-radius: 6px;
+    padding: 13px 16px;
+    margin: 14px 0;
+  }
+
+  .ncert-explore {
+    background: #fef9ef;
+    border: 1.5px solid #e0a94f;
+    border-left: 6px solid #d48215;
+  }
+
+  .ncert-dontmiss {
+    background: #fdf3f2;
+    border: 1.5px solid #d98b82;
+    border-left: 6px solid #9e2a2b;
+  }
+
+  .ncert-box-label {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 800;
+    font-size: 9.2pt;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .ncert-explore .ncert-box-label { color: #a65e04; }
+  .ncert-dontmiss .ncert-box-label { color: #8c1d18; }
+
+  blockquote.poem {
+    background: #fffdf8;
+    border-left: 3px solid #c9862b;
+    padding: 10px 14px;
+    margin: 8px 0;
+    font-style: italic;
+    color: #36291a;
+  }
+
+  /* Figures */
+  .figure-card {
+    background: #faf8f4;
+    border: 1px solid #ddd2bf;
+    border-radius: 6px;
+    padding: 10px;
+    margin: 14px 0;
+    text-align: center;
+  }
+
+  .figure-card img {
+    max-width: 100%;
+    height: auto;
+    max-height: 310px;
+    object-fit: contain;
+    border-radius: 4px;
+    border: 1px solid #cbbba0;
+  }
+
+  .figure-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 14px 0;
+  }
+
+  .figure-grid .figure-card {
+    margin: 0;
+  }
+
+  .figure-grid .figure-card img {
+    max-height: 230px;
+  }
+
+  .figure-caption {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 8.8pt;
+    color: #463c31;
+    margin-top: 7px;
+    line-height: 1.38;
+  }
+
+  .figure-caption strong {
+    color: #7c2816;
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 16px 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 9.2pt;
+  }
+
+  th {
+    background: #7c2816;
+    color: #ffffff;
+    text-align: left;
+    padding: 8px 10px;
+    font-weight: 600;
+  }
+
+  td {
+    border: 1px solid #dfd4c3;
+    padding: 7px 10px;
+    vertical-align: top;
+  }
+
+  tr:nth-child(even) td {
+    background: #fcf9f2;
+  }
+
+  /* Q&A Styling */
+  .qa-category {
+    background: #2f3e46;
+    color: #ffffff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 10.2pt;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 4px;
+    margin: 18px 0 10px 0;
+    letter-spacing: 0.03em;
+  }
+
+  .qa-item {
+    border: 1px solid #e3dacb;
+    border-radius: 5px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    background: #ffffff;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: #5e190b;
+    margin-bottom: 5px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 9.8pt;
+  }
+
+  .qa-a {
+    margin: 0;
+    color: #242926;
+    font-size: 9.8pt;
+  }
+
+  .qa-a ul {
+    margin: 4px 0 2px 0;
+  }
+
+  .seminar-script {
+    background: #f5f9f2;
+    border: 1px solid #b9d1ac;
+    border-left: 5px solid #3f7033;
+    border-radius: 5px;
+    padding: 12px 16px;
+    margin: 14px 0;
+  }
+
+  .svg-wrap {
+    background: #fffdf9;
+    border: 1px solid #dfd3bf;
+    border-radius: 6px;
+    padding: 10px;
+    margin: 14px 0;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="page-container">
+
+  <!-- HEADER -->
+  <header class="seminar-header">
+    <div class="badge-row">
+      <span class="badge">Social Science Seminar</span>
+      <span class="badge secondary">Grade 9 NCERT • Part II</span>
+      <span class="badge outline">Chapter 3 • Pages 50–53</span>
+    </div>
+    <h1>Resistance and Resilience (1000–1700 CE):<br>Rajput–Mughal Dynamics &amp; Mewar's Unbroken Defiance</h1>
+    <p class="subtitle">Comprehensive Seminar Notes, All Textbook Points (Pages 50–53), Historical Illustrations, Strategic Diagrams, and Complete Q&amp;A Bank</p>
+
+    <div class="meta-grid">
+      <div class="meta-item">
+        <strong>Textbook</strong>
+        <em>Understanding Society: India and Beyond (Part II)</em>
+      </div>
+      <div class="meta-item">
+        <strong>Chapter &amp; Subject</strong>
+        Chapter 3 — History
+      </div>
+      <div class="meta-item">
+        <strong>Page Scope</strong>
+        Pages 50, 51, 52 &amp; 53 (Complete)
+      </div>
+      <div class="meta-item">
+        <strong>Key Focus</strong>
+        Panipat, Khanua, Chittor, Haldighati, Bhils, Dewair, Amar Singh
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 0: SEMINAR OVERVIEW & KEY NOTES -->
+  <div class="key-notes-box no-break">
+    <div class="box-title">Quick Key Notes — Master Revision Snapshot (Pages 50–53)</div>
+    <ul>
+      <li><strong>1526 (First Battle of Panipat):</strong> Weakened Delhi Sultanate under <strong>Ibrāhim Lodī</strong> fell to <strong>Bābur</strong>, marking the start of Mughal rule in northern India.</li>
+      <li><strong>1527 (Battle of Khanua):</strong> <strong>Rāṇā Sangrām Singh I (Rāṇā Sāngā)</strong> of Mewar united a <strong>Rajput confederacy</strong> against Bābur; Bābur won—a major turning point in Indian history.</li>
+      <li><strong>Two Contrasting Rajput Responses:</strong> Some houses like the <strong>Kachhwāhas of Amber</strong> allied with the Mughals and joined the <em>mansabdari</em> system; <strong>Mewar</strong> chose staunch resistance.</li>
+      <li><strong>1567–1568 (Siege of Chittor):</strong> Emperor <strong>Akbar</strong> besieged Chittor for <strong>five months</strong> against <strong>Rāṇā Udai Singh</strong>; fierce Rajput defense, <em>jauhar</em> upon breach, and Udai Singh's retreat to the <strong>Aravalli Hills</strong>.</li>
+      <li><strong>1576 (Battle of Haldighati):</strong> <strong>Mahārāṇā Pratāp</strong> fought Akbar's numerically superior forces, then pivoted to <strong>guerrilla warfare</strong> in the Aravalli hills.</li>
+      <li><strong>Rajput–Bhil Alliance:</strong> Indigenous <strong>Bhil warriors</strong> served as guides through hidden mountain passes, expert archers, and logistical allies.</li>
+      <li><strong>1582 (Battle of Dewair):</strong> Mahārāṇā Pratāp collapsed key Mughal outposts and recovered <strong>most of Mewar's ancestral territories</strong> (except Chittor).</li>
+      <li><strong>Dursā Arhā's Tribute (Let's Explore):</strong> Contemporary poet praised Pratāp for keeping his <em>horses unbranded</em>, refusing <em>Nauroz</em>, and refusing guard duty at <em>Jharokha Darshan</em>.</li>
+      <li><strong>1605–1615 (Mahārāṇā Amar Singh &amp; Treaty):</strong> Resisted <strong>Jahāngīr's</strong> campaigns (1605, 1608, 1609); due to Mewar's defiance and location near trade routes to <strong>Surat</strong>, a peace treaty exempted the Rāṇā from personal Mughal court attendance.</li>
+      <li><strong>Mewar Coat of Arms &amp; Other Heroes:</strong> State emblem depicts a <strong>Rajput warrior, a Bhil warrior, and Eklingji (Shiva)</strong>. <em>Don't Miss Out</em> highlights <strong>Kānhaḍa Deva Chauhān, Rāṇā Hammīra Deva, Rāṇā Kumbhā, and Rāo Surjan Hāḍā</strong>.</li>
+    </ul>
+  </div>
+
+  <!-- SVG TIMELINE -->
+  <div class="svg-wrap no-break">
+    <svg viewBox="0 0 820 155" width="100%" xmlns="http://www.w3.org/2000/svg" aria-label="Timeline of Mewar Resistance 1526-1615">
+      <rect x="0" y="0" width="820" height="155" fill="#fffdf9" rx="6"/>
+      <text x="410" y="22" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="700" fill="#5e190b">CHRONOLOGICAL TIMELINE COVERED IN PAGES 50–53 (1526–1615 CE)</text>
+      <line x1="45" y1="78" x2="775" y2="78" stroke="#8c2d19" stroke-width="3.5"/>
+      
+      <!-- Nodes -->
+      <g font-family="Segoe UI, Arial" text-anchor="middle">
+        <!-- 1526 -->
+        <circle cx="65" cy="78" r="7" fill="#d9822b" stroke="#5e190b" stroke-width="2"/>
+        <text x="65" y="56" font-size="10.5" font-weight="700" fill="#5e190b">1526</text>
+        <text x="65" y="102" font-size="8.8" font-weight="700" fill="#222">Panipat</text>
+        <text x="65" y="114" font-size="7.8" fill="#555">Babur defeats</text>
+        <text x="65" y="125" font-size="7.8" fill="#555">Ibrahim Lodi</text>
+
+        <!-- 1527 -->
+        <circle cx="175" cy="78" r="7" fill="#d9822b" stroke="#5e190b" stroke-width="2"/>
+        <text x="175" y="56" font-size="10.5" font-weight="700" fill="#5e190b">1527</text>
+        <text x="175" y="102" font-size="8.8" font-weight="700" fill="#222">Khanua</text>
+        <text x="175" y="114" font-size="7.8" fill="#555">Rana Sanga's</text>
+        <text x="175" y="125" font-size="7.8" fill="#555">Confederacy</text>
+
+        <!-- 1567-68 -->
+        <circle cx="295" cy="78" r="7" fill="#9e2a2b" stroke="#5e190b" stroke-width="2"/>
+        <text x="295" y="56" font-size="10.5" font-weight="700" fill="#5e190b">1567–68</text>
+        <text x="295" y="102" font-size="8.8" font-weight="700" fill="#222">Siege of Chittor</text>
+        <text x="295" y="114" font-size="7.8" fill="#555">Udai Singh;</text>
+        <text x="295" y="125" font-size="7.8" fill="#555">5-month siege</text>
+
+        <!-- 1576 -->
+        <circle cx="415" cy="78" r="7" fill="#9e2a2b" stroke="#5e190b" stroke-width="2"/>
+        <text x="415" y="56" font-size="10.5" font-weight="700" fill="#5e190b">1576</text>
+        <text x="415" y="102" font-size="8.8" font-weight="700" fill="#222">Haldighati</text>
+        <text x="415" y="114" font-size="7.8" fill="#555">Maharana Pratap;</text>
+        <text x="415" y="125" font-size="7.8" fill="#555">Guerrilla shift</text>
+
+        <!-- 1582 -->
+        <circle cx="535" cy="78" r="7" fill="#3f7033" stroke="#1f3b18" stroke-width="2"/>
+        <text x="535" y="56" font-size="10.5" font-weight="700" fill="#2c5422">1582</text>
+        <text x="535" y="102" font-size="8.8" font-weight="700" fill="#222">Dewair Victory</text>
+        <text x="535" y="114" font-size="7.8" fill="#555">Bhil alliance;</text>
+        <text x="535" y="125" font-size="7.8" fill="#555">Mewar reclaimed</text>
+
+        <!-- 1605-09 -->
+        <circle cx="650" cy="78" r="7" fill="#355070" stroke="#1c2c40" stroke-width="2"/>
+        <text x="650" y="56" font-size="10.5" font-weight="700" fill="#1c2c40">1605–09</text>
+        <text x="650" y="102" font-size="8.8" font-weight="700" fill="#222">Amar Singh</text>
+        <text x="650" y="114" font-size="7.8" fill="#555">Defies Jahangir's</text>
+        <text x="650" y="125" font-size="7.8" fill="#555">3 expeditions</text>
+
+        <!-- 1615 -->
+        <circle cx="755" cy="78" r="7" fill="#355070" stroke="#1c2c40" stroke-width="2"/>
+        <text x="755" y="56" font-size="10.5" font-weight="700" fill="#1c2c40">Peace Treaty</text>
+        <text x="755" y="102" font-size="8.8" font-weight="700" fill="#222">Autonomy Kept</text>
+        <text x="755" y="114" font-size="7.8" fill="#555">No personal court</text>
+        <text x="755" y="125" font-size="7.8" fill="#555">attendance (Surat)</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- PAGE 50 DETAILED -->
+  <h2>1. Decline of the Delhi Sultanate, Bābur's Invasion &amp; Rajput–Mughal Dynamics <span class="page-tag">Page 50</span></h2>
+
+  <h3>A. Early 16th-Century Political Transition (1526)</h3>
+  <ul>
+    <li><strong>Weakening of the Delhi Sultanate:</strong> By the early 1500s, the Delhi Sultanate weakened considerably under its final ruler, <strong>Ibrāhim Lodī</strong>.</li>
+    <li><strong>Two Simultaneous Developments:</strong>
+      <ol>
+        <li>Invasion from Central Asia led by <strong>Bābur</strong>.</li>
+        <li>Indian regional rulers asserting their political independence and authority.</li>
+      </ol>
+    </li>
+    <li><strong>First Battle of Panipat (1526):</strong> Bābur defeated Ibrāhim Lodī's forces in 1526, ending the Delhi Sultanate and establishing Mughal power in northern India.</li>
+  </ul>
+
+  <h3>B. Rāṇā Sāngā and the Battle of Khanua (1527)</h3>
+  <ul>
+    <li><strong>Formation of a Rajput Confederacy:</strong> In <strong>1527</strong>, <strong>Rāṇā Sangrām Singh I</strong>—popularly known as <strong>Rāṇā Sāngā</strong> of Mewar—united several Rajput rulers into a powerful confederacy to resist Bābur's advance.</li>
+    <li><strong>Outcome &amp; Historical Significance:</strong> At the <strong>Battle of Khanua (1527)</strong>, the conflict ended in Bābur's favour. Although Bābur prevailed, the battle is recognized as a major turning point in Indian history and an early demonstration of large-scale, organized Rajput military resistance.</li>
+  </ul>
+
+  <h3>C. Contrasting Rajput–Mughal Relations</h3>
+  <p>As the Mughal Empire consolidated its hold over northern India, Rajput kingdoms did not respond uniformly. The textbook highlights two distinct political pathways:</p>
+
+  <table class="no-break">
+    <thead>
+      <tr>
+        <th style="width: 24%;">Approach</th>
+        <th style="width: 26%;">Example Kingdom / House</th>
+        <th style="width: 50%;">Key Features &amp; Mechanism</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Cooperative Diplomacy &amp; Integration</strong></td>
+        <td><strong>Kachhwāha Rajputs</strong> of Amber</td>
+        <td>Negotiated cooperative political ties with the Mughal Empire; integrated into the imperial administrative and military hierarchy through the <strong><em>mansabdari</em> system</strong> (receiving <em>mansabs</em> or official ranks).</td>
+      </tr>
+      <tr>
+        <td><strong>Active Military Resistance</strong></td>
+        <td><strong>Sisodias of Mewar</strong> (Udai Singh, Mahārāṇā Pratāp, Amar Singh)</td>
+        <td>Refused Mughal suzerainty and court submission; endured long sieges, shifted to terrain-based guerrilla warfare, and preserved regional pride and autonomy for generations.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>D. Akbar's Siege of Chittor (1567–1568) &amp; Rāṇā Udai Singh</h3>
+  <ul>
+    <li><strong>Mughal Attack on Mewar:</strong> As Mughal power expanded under Emperor <strong>Akbar</strong>, he launched a military campaign against Mewar and laid siege to the formidable <strong>Fort of Chittor</strong> in <strong>1567–1568</strong>.</li>
+    <li><strong>Five-Month Resistance:</strong> Under <strong>Rāṇā Udai Singh</strong>, the Rajput defenders put up fierce resistance for <strong>five months</strong>, forcing the Mughal army to pay a heavy price in lives and resources.</li>
+    <li><strong>Meaning and Act of <em>Jauhar</em>:</strong> When the Chittor fort was finally breached, Rajput women performed <strong><em>jauhar</em></strong>—explained in the NCERT text as an act where women jumped into mass fires to avoid capture, abuse, and enslavement by conquering forces, viewed as a final act of resistance and preservation of honour.</li>
+    <li><strong>Strategic Withdrawal to the Aravallis:</strong> Rather than surrender, <strong>Rāṇā Udai Singh</strong> retreated to the rugged <strong>Aravalli Hills</strong> to sustain Mewar's resistance.</li>
+  </ul>
+
+  <!-- PAGE 51 DETAILED -->
+  <h2>2. Mahārāṇā Pratāp, Battle of Haldighati &amp; Guerrilla Strategy <span class="page-tag">Page 51</span></h2>
+
+  <ul>
+    <li><strong>Succession &amp; Renewed Conflict (1576):</strong> Following Rāṇā Udai Singh, his son and successor <strong>Mahārāṇā Pratāp</strong> refused to accept Mughal overlordship. In <strong>1576</strong>, Akbar launched an attack against Mewar.</li>
+    <li><strong>The Battle of Haldighati (1576):</strong> Mahārāṇā Pratāp confronted the Mughal army in the narrow mountain pass of <strong>Haldighati</strong>.</li>
+    <li><strong>Shift in Military Strategy:</strong> Recognizing the vast numerical superiority and artillery strength of the Mughal imperial army in open-field battles, Mahārāṇā Pratāp adapted his strategy:
+      <ul>
+        <li>He withdrew into the rocky, forested terrain of the <strong>Aravalli Hills</strong>.</li>
+        <li>He shifted to <strong>guerrilla warfare</strong>—executing rapid surprise attacks, targeted raids, and ambushes against Mughal detachments and supply lines.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="figure-card no-break">
+    <img src="haldighati_1796225962624.jpg" alt="Battle of Haldighati 1576 illustration">
+    <div class="figure-caption">
+      <strong>Textbook Reference — Fig. 3.2 (Visual Reconstruction):</strong> <em>A painting depicting the Battle of Haldighati (1576).</em> Mahārāṇā Pratāp leads Rajput cavalry through the narrow Aravalli pass against Mughal horsemen and war elephants, illustrating the tactical clash between regional defenders and imperial forces.
+    </div>
+  </div>
+
+  <!-- PAGE 52 DETAILED -->
+  <h2>3. Bhil Alliance, Victory at Dewair (1582) &amp; Poet Dursā Arhā <span class="page-tag">Pages 51–52</span></h2>
+
+  <h3>A. Crucial Alliance with the Local Bhil Community</h3>
+  <ul>
+    <li><strong>Grassroots Solidarity:</strong> Mewar's resistance was not solely a royal military effort—it relied deeply on an alliance with the indigenous forest-dwelling <strong>Bhil community</strong> of the Aravalli region.</li>
+    <li><strong>Three Vital Contributions of the Bhils:</strong>
+      <ol>
+        <li><strong>Terrain Mastery &amp; Navigation:</strong> Their intimate knowledge of dense forests, hill ridges, and hidden mountain passes allowed them to serve as indispensable guides.</li>
+        <li><strong>Archery &amp; Combat Skill:</strong> Skilled Bhil archers fought alongside Rajput troops, excelling in hill ambushes and guerrilla skirmishes.</li>
+        <li><strong>Logistical &amp; Tactical Support:</strong> They maintained communication, supplies, and shelter in remote mountain strongholds during prolonged hardship.</li>
+      </ol>
+    </li>
+  </ul>
+
+  <h3>B. The Battle of Dewair (1582) &amp; Territorial Recovery</h3>
+  <ul>
+    <li><strong>Decisive Engagement (1582):</strong> Fought near Udaipur in <strong>1582</strong>, the <strong>Battle of Dewair</strong> saw Mahārāṇā Pratāp's forces—backed by guerrilla tactics and Bhil support—overrun and collapse major Mughal military outposts in Mewar.</li>
+    <li><strong>Reclaiming Ancestral Lands:</strong> Throughout the <strong>1580s</strong>, Mahārāṇā Pratāp successfully recovered <strong>most of Mewar's ancestral territories</strong> (with the major exception of Chittor Fort), proving the effectiveness of persistent, terrain-adapted resistance.</li>
+  </ul>
+
+  <div class="figure-grid no-break">
+    <div class="figure-card">
+      <img src="bhil_alliance_1796226077009.jpg" alt="Maharana Pratap and Bhil archers in the Aravalli Hills">
+      <div class="figure-caption">
+        <strong>Seminar Illustration — The Rajput–Bhil Alliance (1576–1582):</strong> Mahārāṇā Pratāp strategizing on an Aravalli ridge alongside Bhil archers, whose terrain knowledge and bowmanship anchored Mewar's guerrilla campaign.
+      </div>
+    </div>
+    <div class="figure-card">
+      <img src="rajput_hill_fort_vijay_stambh_1796226054570.jpg" alt="Rajput Hill Fort and Victory Memorial Pillar">
+      <div class="figure-caption">
+        <strong>Textbook Reference — Fig. 3.3 &amp; Fort Architecture (Visual Reconstruction):</strong> <em>Victory memorial in Dewair / Rajput hill fortresses in Rajasthan.</em> Hill forts and victory memorials symbolize Mewar's territorial recovery in the 1580s.
+      </div>
+    </div>
+  </div>
+
+  <h3>C. Primary Source &amp; Activity Box — Poet Dursā Arhā's Tribute <span class="page-tag">Page 52</span></h3>
+  <div class="ncert-box ncert-explore no-break">
+    <span class="ncert-box-label">LET'S EXPLORE (NCERT Page 52)</span>
+    <p>After the death of Mahārāṇā Pratāp, renowned 16th-century Rajasthani (Dingal) poet <strong>Dursā Arhā</strong> gave a vivid account of Mahārāṇā Pratāp's unbroken dignity in the following lines:</p>
+    <blockquote class="poem">
+      "O Pratap, you kept your horses unbranded, your head unbowed, your fame untarnished. You were strong enough to carry on your work against heavy odds. You never participated in the Nauroz festival, nor did you mount guard for the imperial presence during Jharokha Darshan. You attained a very high place in this world."
+    </blockquote>
+    <p><strong>Key Historical Symbols in the Poem:</strong></p>
+    <ul>
+      <li><strong>"Horses unbranded":</strong> Refusal to submit cavalry to the Mughal imperial branding (<em>dagh</em>) muster system, which signified vassalage.</li>
+      <li><strong>"Nauroz festival":</strong> Refusal to attend the Mughal court's Persian New Year celebrations as a subordinate noble.</li>
+      <li><strong>"Jharokha Darshan":</strong> Refusal to stand guard beneath the emperor's viewing balcony to offer ceremonial submission.</li>
+    </ul>
+    <p><strong>In-Text Textbook Question:</strong> <em>Identify any two specific actions mentioned in the text which show that Mahārāṇā Pratāp maintained his independence from the Mughal court.</em> (Solved in Q&amp;A Section below.)</p>
+  </div>
+
+  <!-- PAGE 53 DETAILED -->
+  <h2>4. Mahārāṇā Amar Singh, Peace Treaty, Mewar Coat of Arms &amp; Other Rajput Rulers <span class="page-tag">Page 53</span></h2>
+
+  <h3>A. Continuation Under Mahārāṇā Amar Singh &amp; Jahāngīr's Campaigns</h3>
+  <ul>
+    <li><strong>Unbroken Legacy:</strong> After Mahārāṇā Pratāp, his son and successor <strong>Mahārāṇā Amar Singh</strong> continued Mewar's organized military resistance against the Mughals.</li>
+    <li><strong>Countering Jahāngīr's Expeditions:</strong> Amar Singh resisted repeated imperial campaigns dispatched by Emperor <strong>Jahāngīr</strong> in <strong>1605, 1608, and 1609</strong>.</li>
+  </ul>
+
+  <h3>B. Geo-Political Significance (Trade Route to Surat) &amp; The Peace Treaty</h3>
+  <ul>
+    <li><strong>Strategic Location:</strong> Mewar occupied a vital geo-political position because key <strong>trade routes linking northern India to the major Mughal port city of Surat</strong> ran near or through the region. Prolonged warfare disrupted imperial stability and commerce.</li>
+    <li><strong>Negotiated Settlement:</strong> Recognizing Mewar's strategic importance and unbroken defiance, the Mughal state eventually sought peace.</li>
+    <li><strong>Distinctive Autonomy Preserved:</strong> Under the treaty concluded with Jahāngīr, Mewar's unique prestige and political autonomy were respected—most notably, <strong>Mewar's ruler (the Rāṇā) was exempted from personal attendance at the Mughal court</strong> (unlike other Rajput houses).</li>
+  </ul>
+
+  <!-- SVG GEO-STRATEGIC MAP -->
+  <div class="svg-wrap no-break">
+    <svg viewBox="0 0 800 235" width="100%" xmlns="http://www.w3.org/2000/svg" aria-label="Geo-strategic schematic map of Mewar and Surat trade corridor">
+      <rect x="0" y="0" width="800" height="235" fill="#fbf8f1" rx="6"/>
+      <text x="400" y="22" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="700" fill="#5e190b">GEO-STRATEGIC IMPORTANCE OF MEWAR (ARAVALLI STRONGHOLDS &amp; TRADE ROUTE TO SURAT)</text>
+
+      <!-- Aravalli Ridge Shading -->
+      <path d="M 190 160 Q 290 115 380 90 Q 465 70 560 55" stroke="#c8b08a" stroke-width="28" stroke-linecap="round" fill="none" opacity="0.45"/>
+      <text x="435" y="42" text-anchor="middle" font-family="Segoe UI, Arial" font-size="8.8" font-weight="700" fill="#705832">ARAVALLI HILL RANGE (Guerrilla Stronghold)</text>
+
+      <!-- Trade Route Line Agra -> Mewar -> Surat -->
+      <path d="M 700 68 Q 520 96 370 124 Q 220 156 95 190" stroke="#2b5b84" stroke-width="3" stroke-dasharray="7,5" fill="none"/>
+      <text x="590" y="108" font-family="Segoe UI, Arial" font-size="8.5" font-weight="700" fill="#1d4263">Imperial Trade Corridor</text>
+      <text x="155" y="160" font-family="Segoe UI, Arial" font-size="8.5" font-weight="700" fill="#1d4263">Trade Route to Surat</text>
+
+      <!-- Locations -->
+      <g font-family="Segoe UI, Arial">
+        <!-- Delhi / Agra -->
+        <circle cx="700" cy="68" r="7" fill="#355070"/>
+        <text x="700" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1f2f46">Mughal Capital</text>
+        <text x="700" y="86" text-anchor="middle" font-size="8" fill="#444">(Agra / Delhi)</text>
+
+        <!-- Amber -->
+        <circle cx="575" cy="76" r="6" fill="#d9822b"/>
+        <text x="575" y="63" text-anchor="middle" font-size="8.8" font-weight="700" fill="#7c4709">Amber (Kachhwahas)</text>
+
+        <!-- Chittor -->
+        <circle cx="445" cy="116" r="7" fill="#9e2a2b"/>
+        <text x="455" y="136" text-anchor="start" font-size="9" font-weight="700" fill="#7c191a">Chittor Fort (1567–68)</text>
+
+        <!-- Dewair -->
+        <circle cx="375" cy="96" r="6" fill="#3f7033"/>
+        <text x="368" y="81" text-anchor="end" font-size="8.8" font-weight="700" fill="#2b5322">Dewair (1582 Victory)</text>
+
+        <!-- Haldighati -->
+        <circle cx="330" cy="128" r="6" fill="#9e2a2b"/>
+        <text x="338" y="150" text-anchor="start" font-size="8.8" font-weight="700" fill="#7c191a">Haldighati (1576)</text>
+
+        <!-- Udaipur / Aravalli Base -->
+        <circle cx="270" cy="144" r="7" fill="#8c2d19"/>
+        <text x="270" y="168" text-anchor="middle" font-size="9" font-weight="700" fill="#5e190b">Mewar / Udaipur</text>
+        <text x="270" y="180" text-anchor="middle" font-size="7.8" fill="#555">(Bhil–Rajput Base)</text>
+
+        <!-- Surat -->
+        <circle cx="95" cy="190" r="8" fill="#1d4263"/>
+        <text x="95" y="212" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4263">Surat Port (Arabian Sea)</text>
+      </g>
+    </svg>
+  </div>
+
+  <h3>C. Heritage Symbol — Mewar's Coat of Arms (Fig. 3.5) <span class="page-tag">Page 53</span></h3>
+  <div class="figure-card no-break">
+    <img src="mewar_emblem_1796225903989.jpg" alt="Mewar Coat of Arms illustration">
+    <div class="figure-caption">
+      <strong>Textbook Reference — Fig. 3.5 (Visual Reconstruction):</strong> <em>Mewar's Coat of Arms.</em> Commemorates the historic solidarity between communities: a <strong>Rajput warrior</strong> (left) and an indigenous <strong>Bhil warrior</strong> (right) stand united alongside the central regional deity <strong>Eklingji (Shiva)</strong> and the rising sun.
+    </div>
+  </div>
+
+  <h3>D. Other Valiant Rajput Rulers Across Centuries <span class="page-tag">Page 53</span></h3>
+  <div class="ncert-box ncert-dontmiss no-break">
+    <span class="ncert-box-label">DON'T MISS OUT (NCERT Page 53)</span>
+    <p><em>"Other Rajput rulers like <strong>Kānhaḍa Deva Chauhān</strong> (Jalore), <strong>Rāṇā Hammīra Deva</strong> (Ranthambore), <strong>Rāṇā Kumbhā</strong> (Mewar), and <strong>Rāo Surjan Hāḍā</strong> (Bundi) put up a strong resistance at different points of time."</em></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Ruler</th>
+          <th>Kingdom / Stronghold</th>
+          <th>Historical Significance</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Kānhaḍa Deva Chauhān</strong></td>
+          <td>Jalore</td>
+          <td>Led heroic Rajput defense of Jalore against Delhi Sultanate expansion.</td>
+        </tr>
+        <tr>
+          <td><strong>Rāṇā Hammīra Deva</strong></td>
+          <td>Ranthambore</td>
+          <td>Famous for steadfast resistance at Ranthambore Fort and upholding Rajput honour.</td>
+        </tr>
+        <tr>
+          <td><strong>Rāṇā Kumbhā</strong></td>
+          <td>Mewar (1433–1468)</td>
+          <td>Consolidated Mewar's defensive network and constructed strategic hill forts like Kumbhalgarh.</td>
+        </tr>
+        <tr>
+          <td><strong>Rāo Surjan Hāḍā</strong></td>
+          <td>Bundi</td>
+          <td>Put up notable resistance in the Hadaoti region before negotiating honourable terms.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- PAGE BREAK FOR Q&A -->
+  <div class="page-break"></div>
+
+  <h2>5. Complete Questions &amp; Answers Bank (Textbook, Exam &amp; Seminar Viva)</h2>
+
+  <div class="qa-category">Part A: NCERT In-Text &amp; Chapter Big Questions (Related to Pages 50–53)</div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q1. (LET'S EXPLORE — Page 52) Identify any two specific actions mentioned in poet Dursā Arhā's text which show that Mahārāṇā Pratāp maintained his independence from the Mughal court.</div>
+    <div class="qa-a">
+      <strong>Answer:</strong> Based on Dursā Arhā's tribute, the specific actions showing Mahārāṇā Pratāp's independence are (any two):
+      <ul>
+        <li><strong>Kept his horses unbranded:</strong> He refused to submit his warhorses to the Mughal imperial branding (<em>dagh</em>) system, which would have marked subordination.</li>
+        <li><strong>Never participated in the Nauroz festival:</strong> He boycotted the imperial New Year court festivities held by the Mughal emperor.</li>
+        <li><strong>Did not mount guard during Jharokha Darshan:</strong> He refused to stand in ceremonial attendance beneath the emperor's viewing balcony, keeping his "head unbowed."</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q2. (Chapter Big Question) How did Indian rulers use both resistance and alliances to safeguard their lands? (Answer with reference to Pages 50–53)</div>
+    <div class="qa-a">
+      <strong>Answer:</strong> During the 16th and 17th centuries, Rajput rulers used a combination of military resistance, community alliances, and strategic diplomacy:
+      <ul>
+        <li><strong>Military Confederacies:</strong> Rāṇā Sāngā united multiple Rajput houses into a confederacy to fight Bābur at the Battle of Khanua (1527).</li>
+        <li><strong>Fortress Defense &amp; Terrain Warfare:</strong> Rāṇā Udai Singh defended Chittor for five months (1567–68) before retreating to the Aravalli Hills; Mahārāṇā Pratāp later pivoted after Haldighati (1576) to guerrilla warfare in the rugged hills.</li>
+        <li><strong>Local Community Alliances:</strong> Mewar allied closely with the indigenous <strong>Bhil community</strong>, using their archery skills and intimate terrain knowledge to win at Dewair (1582).</li>
+        <li><strong>Political Alliances &amp; Treaties:</strong> While houses like the Kachhwāhas of Amber integrated via the <em>mansabdari</em> system, Mewar under Amar Singh used sustained resistance (1605–09) to secure an honourable treaty exempting its Rāṇā from personal attendance at the Mughal court.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="qa-category">Part B: Objective / 1-Mark Questions &amp; Answers</div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q3. Which battle in 1526 ended the Delhi Sultanate and established Mughal rule in northern India?</div>
+    <div class="qa-a"><strong>Answer:</strong> The <strong>First Battle of Panipat (1526)</strong>, in which Bābur defeated Ibrāhim Lodī.</div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q4. Who led the Rajput confederacy against Bābur in the Battle of Khanua (1527)?</div>
+    <div class="qa-a"><strong>Answer:</strong> <strong>Rāṇā Sangrām Singh I</strong>, popularly known as <strong>Rāṇā Sāngā</strong> of Mewar.</div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q5. Name one Rajput kingdom that chose cooperative ties with the Mughals through the <em>mansabdari</em> system.</div>
+    <div class="qa-a"><strong>Answer:</strong> The <strong>Kachhwāha Rajputs of Amber</strong>.</div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q6. How long did the Mughal siege of Chittor Fort (1567–1568) last under Rāṇā Udai Singh?</div>
+    <div class="qa-a"><strong>Answer:</strong> Over <strong>five months</strong>, costing the Mughal army heavily before the fort was breached.</div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q7. In which year was the Battle of Dewair fought, and what was its outcome?</div>
+    <div class="qa-a"><strong>Answer:</strong> It was fought in <strong>1582</strong>; Mahārāṇā Pratāp defeated key Mughal outposts and reclaimed most of Mewar's ancestral territories (except Chittor).</div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q8. Which three figures appear on Mewar's Coat of Arms (Fig. 3.5)?</div>
+    <div class="qa-a"><strong>Answer:</strong> A <strong>Rajput warrior</strong>, a <strong>Bhil warrior</strong>, and the central deity <strong>Eklingji (Shiva)</strong>.</div>
+  </div>
+
+  <div class="qa-category">Part C: Short-Answer Questions (3 Marks Each)</div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q9. Why did Mahārāṇā Pratāp shift from conventional battle to guerrilla warfare after 1576?</div>
+    <div class="qa-a">
+      <strong>Answer:</strong>
+      <ul>
+        <li>In the Battle of Haldighati (1576), Mahārāṇā Pratāp faced a numerically superior and heavily equipped Mughal imperial army.</li>
+        <li>Open-field conventional warfare favoured the larger imperial force.</li>
+        <li>By retreating into the rugged, forested <strong>Aravalli Hills</strong>, Pratāp neutralized Mughal numbers and artillery, launching surprise raids and ambushes with local Bhil support—a tactic that later led to victory at Dewair (1582).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q10. Explain the role and importance of the Bhil community in Mewar's resistance.</div>
+    <div class="qa-a">
+      <strong>Answer:</strong>
+      <ul>
+        <li><strong>Terrain Guides:</strong> Living in the Aravalli forests, the Bhils knew hidden mountain passes and trails unknown to Mughal forces.</li>
+        <li><strong>Archery &amp; Guerrilla Combat:</strong> Skilled Bhil archers strengthened Pratāp's forces during ambushes and raids on Mughal outposts.</li>
+        <li><strong>Logistical Support &amp; Legacy:</strong> They helped sustain supply lines during years of hardship. This deep bond is permanently honoured on <strong>Mewar's Coat of Arms</strong>, showing a Bhil warrior standing equal beside a Rajput warrior.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q11. Why did the Mughals eventually negotiate a peace treaty with Mahārāṇā Amar Singh?</div>
+    <div class="qa-a">
+      <strong>Answer:</strong>
+      <ul>
+        <li><strong>Sustained Resistance:</strong> Mahārāṇā Amar Singh successfully countered multiple expeditions sent by Emperor Jahāngīr in <strong>1605, 1608, and 1609</strong>.</li>
+        <li><strong>Geo-Political &amp; Trade Importance:</strong> Mewar lay along crucial trade routes connecting northern India to the major Mughal port of <strong>Surat</strong>; continued conflict threatened imperial trade and stability.</li>
+        <li><strong>Honourable Terms:</strong> Recognizing Mewar's determination, the Mughals signed a treaty that preserved Mewar's prestige and exempted the Rāṇā from personal attendance at the Mughal court.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q12. What was <em>jauhar</em> as described in the context of the Siege of Chittor (1567–1568)?</div>
+    <div class="qa-a">
+      <strong>Answer:</strong> When the fort of Chittor was breached after a five-month Mughal siege, Rajput women committed <em>jauhar</em> by jumping into mass fires. The NCERT textbook explains this as a desperate final act of resistance taken to protect their honour and avoid capture, abuse, and enslavement by conquering armies.
+    </div>
+  </div>
+
+  <div class="qa-category">Part D: Long-Answer / Seminar Analytical Questions (5 Marks Each)</div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q13. Trace the unbroken arc of Mewar's resistance from Rāṇā Sāngā to Mahārāṇā Amar Singh (1527–1615). How does it illustrate both "Resistance" and "Resilience"?</div>
+    <div class="qa-a">
+      <strong>Answer:</strong>
+      <ol>
+        <li><strong>Rāṇā Sāngā (1527):</strong> Organized a broad Rajput confederacy to challenge Bābur at the Battle of Khanua—showing early collective resistance.</li>
+        <li><strong>Rāṇā Udai Singh (1567–1568):</strong> Defended Chittor Fort for five months against Akbar; when Chittor fell, he relocated to the Aravalli Hills instead of surrendering—showing strategic resilience.</li>
+        <li><strong>Mahārāṇā Pratāp (1576–1582+):</strong> Fought at Haldighati (1576), adapted to guerrilla warfare in the Aravallis with the <strong>Bhil community</strong>, defeated Mughal outposts at <strong>Dewair (1582)</strong>, and recovered most of Mewar. Even in death, poet Dursā Arhā celebrated his refusal of Mughal court rituals (<em>dagh</em>, Nauroz, Jharokha Darshan).</li>
+        <li><strong>Mahārāṇā Amar Singh (1605–1615):</strong> Resisted Jahāngīr's campaigns (1605, 1608, 1609) until the Mughals—needing secure trade routes to Surat—agreed to a treaty recognizing Mewar's autonomy and exempting its ruler from personal court attendance.</li>
+      </ol>
+      <strong>Conclusion:</strong> Mewar demonstrated <em>resistance</em> by actively fighting imperial subjugation across four generations, and <em>resilience</em> by adapting tactics, building grassroots Bhil alliances, and preserving sovereignty and cultural honour despite losing its capital fort.
+    </div>
+  </div>
+
+  <div class="qa-item no-break">
+    <div class="qa-q">Q14. Who are the four additional Rajput rulers mentioned in the "DON'T MISS OUT" box on Page 53, and why are they included?</div>
+    <div class="qa-a">
+      <strong>Answer:</strong> The four rulers are:
+      <ul>
+        <li><strong>Kānhaḍa Deva Chauhān</strong> of <strong>Jalore</strong></li>
+        <li><strong>Rāṇā Hammīra Deva</strong> of <strong>Ranthambore</strong></li>
+        <li><strong>Rāṇā Kumbhā</strong> of <strong>Mewar</strong></li>
+        <li><strong>Rāo Surjan Hāḍā</strong> of <strong>Bundi</strong></li>
+      </ul>
+      They are included to show that Rajput resistance was not limited to one ruler or one battle—rather, multiple kingdoms across Rajasthan defended their independence at different times between the medieval and early modern periods.
+    </div>
+  </div>
+
+  <div class="qa-category">Part E: 2-Minute Seminar Presentation Script &amp; Viva Tips</div>
+
+  <div class="seminar-script no-break">
+    <h4>Ready-to-Speak Seminar Opening &amp; Structure (Pages 50–53)</h4>
+    <p><em>"Good morning everyone. Today my seminar covers <strong>Pages 50 to 53 of NCERT Grade 9 Social Science Part II, Chapter 3: Resistance and Resilience (1000–1700 CE)</strong>, focusing on Rajput–Mughal dynamics and Mewar's remarkable struggle."</em></p>
+    <ol>
+      <li><strong>Start (1526–1527):</strong> Explain how Bābur defeated Ibrāhim Lodī at Panipat (1526), prompting Rāṇā Sāngā of Mewar to lead a Rajput confederacy at Khanua (1527).</li>
+      <li><strong>Contrast (Diplomacy vs. Defiance):</strong> Contrast the Kachhwāhas of Amber (who joined the Mughal <em>mansabdari</em> system) with Mewar's choice of resistance under Rāṇā Udai Singh at the five-month Siege of Chittor (1567–68).</li>
+      <li><strong>Turning Point (1576–1582):</strong> Show the Haldighati and Bhil Alliance pictures—explain how Mahārāṇā Pratāp shifted to guerrilla warfare in the Aravallis with Bhil archers and guides, culminating in the <strong>1582 victory at Dewair</strong>.</li>
+      <li><strong>Cultural Pride &amp; Legacy:</strong> Quote <strong>Dursā Arhā's</strong> poem (unbranded horses, no Nauroz, no Jharokha Darshan), explain <strong>Amar Singh's</strong> resistance (1605–1609) and the Surat-route treaty, and conclude with <strong>Mewar's Coat of Arms</strong> (Rajput + Bhil + Eklingji) and the four rulers in <em>Don't Miss Out</em>.</li>
+    </ol>
+  </div>
+
+</div>
+</body>
+</html>
